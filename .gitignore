@@ -1,0 +1,45 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# TensorFlow / Keras temporary files
+*.h5
+*.temp
+
+# Local configuration
+.env
+
+
+# Dataset - do not upload medical images
+data/raw/images_kdc-dl/
+
+# Dataset files - keep locally, do not upload
+data/raw/
+data/processed/
